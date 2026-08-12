@@ -1,0 +1,570 @@
+2026-08-12T06:00:30+02:00 gpubox kernel: audit: type=1400 audit(1786507230.415:253): apparmor="DENIED" operation="open" class="file" profile="snap.firmware-updater.firmware-notifier" name="/proc/sys/vm/max_map_count" pid=17701 comm="firmware-notifi" requested_mask="r" denied_mask="r" fsuid=1000 ouid=0
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: GPU at PCI:0000:01:00: GPU-d16017b1-3b94-a19e-d7de-d910c8a72c42
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: GPU Board Serial Number: 0
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: Xid (PCI:0000:01:00): 79, GPU has fallen off the bus.
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: GPU 0000:01:00.0: GPU has fallen off the bus.
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: GPU 0000:01:00.0: GPU serial number is 0.
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: krcRcAndNotifyAllChannels_IMPL: RC all channels for critical error 79.
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _threadNodeCheckTimeout: API_GPU_ATTACHED_SANITY_CHECK failed!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _threadNodeCheckTimeout: API_GPU_ATTACHED_SANITY_CHECK failed!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _threadNodeCheckTimeout: API_GPU_ATTACHED_SANITY_CHECK failed!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _threadNodeCheckTimeout: API_GPU_ATTACHED_SANITY_CHECK failed!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _threadNodeCheckTimeout: API_GPU_ATTACHED_SANITY_CHECK failed!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _threadNodeCheckTimeout: API_GPU_ATTACHED_SANITY_CHECK failed!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _threadNodeCheckTimeout: API_GPU_ATTACHED_SANITY_CHECK failed!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _threadNodeCheckTimeout: API_GPU_ATTACHED_SANITY_CHECK failed!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _threadNodeCheckTimeout: API_GPU_ATTACHED_SANITY_CHECK failed!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _threadNodeCheckTimeout: API_GPU_ATTACHED_SANITY_CHECK failed!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _threadNodeCheckTimeout: API_GPU_ATTACHED_SANITY_CHECK failed!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _threadNodeCheckTimeout: API_GPU_ATTACHED_SANITY_CHECK failed!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _threadNodeCheckTimeout: API_GPU_ATTACHED_SANITY_CHECK failed!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _threadNodeCheckTimeout: API_GPU_ATTACHED_SANITY_CHECK failed!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _threadNodeCheckTimeout: API_GPU_ATTACHED_SANITY_CHECK failed!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _threadNodeCheckTimeout: API_GPU_ATTACHED_SANITY_CHECK failed!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _threadNodeCheckTimeout: API_GPU_ATTACHED_SANITY_CHECK failed!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _threadNodeCheckTimeout: API_GPU_ATTACHED_SANITY_CHECK failed!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _threadNodeCheckTimeout: API_GPU_ATTACHED_SANITY_CHECK failed!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _threadNodeCheckTimeout: API_GPU_ATTACHED_SANITY_CHECK failed!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _threadNodeCheckTimeout: API_GPU_ATTACHED_SANITY_CHECK failed!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _threadNodeCheckTimeout: API_GPU_ATTACHED_SANITY_CHECK failed!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _threadNodeCheckTimeout: API_GPU_ATTACHED_SANITY_CHECK failed!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _threadNodeCheckTimeout: API_GPU_ATTACHED_SANITY_CHECK failed!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _threadNodeCheckTimeout: API_GPU_ATTACHED_SANITY_CHECK failed!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _threadNodeCheckTimeout: API_GPU_ATTACHED_SANITY_CHECK failed!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _threadNodeCheckTimeout: API_GPU_ATTACHED_SANITY_CHECK failed!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _threadNodeCheckTimeout: API_GPU_ATTACHED_SANITY_CHECK failed!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _threadNodeCheckTimeout: API_GPU_ATTACHED_SANITY_CHECK failed!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _threadNodeCheckTimeout: API_GPU_ATTACHED_SANITY_CHECK failed!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _threadNodeCheckTimeout: API_GPU_ATTACHED_SANITY_CHECK failed!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _threadNodeCheckTimeout: API_GPU_ATTACHED_SANITY_CHECK failed!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _threadNodeCheckTimeout: API_GPU_ATTACHED_SANITY_CHECK failed!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _threadNodeCheckTimeout: API_GPU_ATTACHED_SANITY_CHECK failed!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _threadNodeCheckTimeout: API_GPU_ATTACHED_SANITY_CHECK failed!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _threadNodeCheckTimeout: API_GPU_ATTACHED_SANITY_CHECK failed!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _threadNodeCheckTimeout: API_GPU_ATTACHED_SANITY_CHECK failed!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _threadNodeCheckTimeout: API_GPU_ATTACHED_SANITY_CHECK failed!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _threadNodeCheckTimeout: API_GPU_ATTACHED_SANITY_CHECK failed!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: prbEncStartAlloc: Can't allocate memory for protocol buffers.
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: A GPU crash dump has been created. If possible, please run
+                                       NVRM: nvidia-bug-report.sh as root to collect this data before
+                                       NVRM: the NVIDIA kernel module is unloaded.
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: Xid (PCI:0000:01:00): 154, GPU recovery action changed from 0x0 (None) to 0x2 (OS Reboot)
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 78 sequence 6674!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: nvCheckOkFailedNoLog: Check failed: GPU lost from the bus [NV_ERR_GPU_IS_LOST] (0x0000000F) returned from nvdEngineDumpCallbackHelper(pGpu, pPrbEnc, pNvDumpState, pEngineCallback) @ nv_debug_dump.c:273
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 78 sequence 6675!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: nvCheckOkFailedNoLog: Check failed: GPU lost from the bus [NV_ERR_GPU_IS_LOST] (0x0000000F) returned from nvdEngineDumpCallbackHelper(pGpu, pPrbEnc, pNvDumpState, pEngineCallback) @ nv_debug_dump.c:273
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 78 sequence 6676!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: nvCheckOkFailedNoLog: Check failed: GPU lost from the bus [NV_ERR_GPU_IS_LOST] (0x0000000F) returned from nvdEngineDumpCallbackHelper(pGpu, pPrbEnc, pNvDumpState, pEngineCallback) @ nv_debug_dump.c:273
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 78 sequence 6677!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: nvCheckOkFailedNoLog: Check failed: GPU lost from the bus [NV_ERR_GPU_IS_LOST] (0x0000000F) returned from nvdEngineDumpCallbackHelper(pGpu, pPrbEnc, pNvDumpState, pEngineCallback) @ nv_debug_dump.c:273
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 78 sequence 6678!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: nvCheckOkFailedNoLog: Check failed: GPU lost from the bus [NV_ERR_GPU_IS_LOST] (0x0000000F) returned from nvdEngineDumpCallbackHelper(pGpu, pPrbEnc, pNvDumpState, pEngineCallback) @ nv_debug_dump.c:273
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 78 sequence 6679!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: nvCheckOkFailedNoLog: Check failed: GPU lost from the bus [NV_ERR_GPU_IS_LOST] (0x0000000F) returned from nvdEngineDumpCallbackHelper(pGpu, pPrbEnc, pNvDumpState, pEngineCallback) @ nv_debug_dump.c:273
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 78 sequence 6680!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: nvCheckOkFailedNoLog: Check failed: GPU lost from the bus [NV_ERR_GPU_IS_LOST] (0x0000000F) returned from nvdEngineDumpCallbackHelper(pGpu, pPrbEnc, pNvDumpState, pEngineCallback) @ nv_debug_dump.c:273
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 78 sequence 6681!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: nvCheckOkFailedNoLog: Check failed: GPU lost from the bus [NV_ERR_GPU_IS_LOST] (0x0000000F) returned from nvdEngineDumpCallbackHelper(pGpu, pPrbEnc, pNvDumpState, pEngineCallback) @ nv_debug_dump.c:273
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 78 sequence 6682!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: nvCheckOkFailedNoLog: Check failed: GPU lost from the bus [NV_ERR_GPU_IS_LOST] (0x0000000F) returned from nvdEngineDumpCallbackHelper(pGpu, pPrbEnc, pNvDumpState, pEngineCallback) @ nv_debug_dump.c:273
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 78 sequence 6683!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: nvCheckOkFailedNoLog: Check failed: GPU lost from the bus [NV_ERR_GPU_IS_LOST] (0x0000000F) returned from nvdEngineDumpCallbackHelper(pGpu, pPrbEnc, pNvDumpState, pEngineCallback) @ nv_debug_dump.c:273
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 78 sequence 6684!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: nvCheckOkFailedNoLog: Check failed: GPU lost from the bus [NV_ERR_GPU_IS_LOST] (0x0000000F) returned from nvdEngineDumpCallbackHelper(pGpu, pPrbEnc, pNvDumpState, pEngineCallback) @ nv_debug_dump.c:273
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 78 sequence 6685!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: nvCheckOkFailedNoLog: Check failed: GPU lost from the bus [NV_ERR_GPU_IS_LOST] (0x0000000F) returned from nvdEngineDumpCallbackHelper(pGpu, pPrbEnc, pNvDumpState, pEngineCallback) @ nv_debug_dump.c:273
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 78 sequence 6686!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: nvCheckOkFailedNoLog: Check failed: GPU lost from the bus [NV_ERR_GPU_IS_LOST] (0x0000000F) returned from nvdEngineDumpCallbackHelper(pGpu, pPrbEnc, pNvDumpState, pEngineCallback) @ nv_debug_dump.c:273
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 78 sequence 6687!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: nvCheckOkFailedNoLog: Check failed: GPU lost from the bus [NV_ERR_GPU_IS_LOST] (0x0000000F) returned from nvdEngineDumpCallbackHelper(pGpu, pPrbEnc, pNvDumpState, pEngineCallback) @ nv_debug_dump.c:273
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 78 sequence 6688!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: nvCheckOkFailedNoLog: Check failed: GPU lost from the bus [NV_ERR_GPU_IS_LOST] (0x0000000F) returned from nvdEngineDumpCallbackHelper(pGpu, pPrbEnc, pNvDumpState, pEngineCallback) @ nv_debug_dump.c:273
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 78 sequence 6689!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: nvCheckOkFailedNoLog: Check failed: GPU lost from the bus [NV_ERR_GPU_IS_LOST] (0x0000000F) returned from nvdEngineDumpCallbackHelper(pGpu, pPrbEnc, pNvDumpState, pEngineCallback) @ nv_debug_dump.c:273
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 78 sequence 6690!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: nvCheckOkFailedNoLog: Check failed: GPU lost from the bus [NV_ERR_GPU_IS_LOST] (0x0000000F) returned from nvdEngineDumpCallbackHelper(pGpu, pPrbEnc, pNvDumpState, pEngineCallback) @ nv_debug_dump.c:273
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 78 sequence 6691!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: nvCheckOkFailedNoLog: Check failed: GPU lost from the bus [NV_ERR_GPU_IS_LOST] (0x0000000F) returned from nvdEngineDumpCallbackHelper(pGpu, pPrbEnc, pNvDumpState, pEngineCallback) @ nv_debug_dump.c:273
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 78 sequence 6692!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: nvCheckOkFailedNoLog: Check failed: GPU lost from the bus [NV_ERR_GPU_IS_LOST] (0x0000000F) returned from nvdEngineDumpCallbackHelper(pGpu, pPrbEnc, pNvDumpState, pEngineCallback) @ nv_debug_dump.c:273
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 78 sequence 6693!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: nvCheckOkFailedNoLog: Check failed: GPU lost from the bus [NV_ERR_GPU_IS_LOST] (0x0000000F) returned from nvdEngineDumpCallbackHelper(pGpu, pPrbEnc, pNvDumpState, pEngineCallback) @ nv_debug_dump.c:273
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 78 sequence 6694!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: nvCheckOkFailedNoLog: Check failed: GPU lost from the bus [NV_ERR_GPU_IS_LOST] (0x0000000F) returned from nvdEngineDumpCallbackHelper(pGpu, pPrbEnc, pNvDumpState, pEngineCallback) @ nv_debug_dump.c:273
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 78 sequence 6695!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: nvCheckOkFailedNoLog: Check failed: GPU lost from the bus [NV_ERR_GPU_IS_LOST] (0x0000000F) returned from nvdEngineDumpCallbackHelper(pGpu, pPrbEnc, pNvDumpState, pEngineCallback) @ nv_debug_dump.c:273
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 78 sequence 6696!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: nvCheckOkFailedNoLog: Check failed: GPU lost from the bus [NV_ERR_GPU_IS_LOST] (0x0000000F) returned from nvdEngineDumpCallbackHelper(pGpu, pPrbEnc, pNvDumpState, pEngineCallback) @ nv_debug_dump.c:273
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 78 sequence 6697!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: nvCheckOkFailedNoLog: Check failed: GPU lost from the bus [NV_ERR_GPU_IS_LOST] (0x0000000F) returned from nvdEngineDumpCallbackHelper(pGpu, pPrbEnc, pNvDumpState, pEngineCallback) @ nv_debug_dump.c:273
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 78 sequence 6698!
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: nvCheckOkFailedNoLog: Check failed: GPU lost from the bus [NV_ERR_GPU_IS_LOST] (0x0000000F) returned from nvdEngineDumpCallbackHelper(pGpu, pPrbEnc, pNvDumpState, pEngineCallback) @ nv_debug_dump.c:273
+2026-08-12T07:05:55+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ journal.c:2239
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertOkFailedNoLog: Assertion failed: GPU lost from the bus [NV_ERR_GPU_IS_LOST] (0x0000000F) returned from pRmApi->Control(pRmApi, RES_GET_CLIENT_HANDLE(pKernelChannel), RES_GET_HANDLE(pKernelChannel), NVA06F_CTRL_CMD_STOP_CHANNEL, &stopChannelParams, sizeof(stopChannelParams)) @ nv_gpu_ops.c:11190
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertOkFailedNoLog: Assertion failed: GPU lost from the bus [NV_ERR_GPU_IS_LOST] (0x0000000F) returned from pRmApi->Control(pRmApi, RES_GET_CLIENT_HANDLE(pKernelChannel), RES_GET_HANDLE(pKernelChannel), NVA06F_CTRL_CMD_STOP_CHANNEL, &stopChannelParams, sizeof(stopChannelParams)) @ nv_gpu_ops.c:11190
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertOkFailedNoLog: Assertion failed: GPU lost from the bus [NV_ERR_GPU_IS_LOST] (0x0000000F) returned from pRmApi->Control(pRmApi, RES_GET_CLIENT_HANDLE(pKernelChannel), RES_GET_HANDLE(pKernelChannel), NVA06F_CTRL_CMD_STOP_CHANNEL, &stopChannelParams, sizeof(stopChannelParams)) @ nv_gpu_ops.c:11190
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertOkFailedNoLog: Assertion failed: GPU lost from the bus [NV_ERR_GPU_IS_LOST] (0x0000000F) returned from pRmApi->Control(pRmApi, RES_GET_CLIENT_HANDLE(pKernelChannel), RES_GET_HANDLE(pKernelChannel), NVA06F_CTRL_CMD_STOP_CHANNEL, &stopChannelParams, sizeof(stopChannelParams)) @ nv_gpu_ops.c:11190
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertOkFailedNoLog: Assertion failed: GPU lost from the bus [NV_ERR_GPU_IS_LOST] (0x0000000F) returned from pRmApi->Control(pRmApi, RES_GET_CLIENT_HANDLE(pKernelChannel), RES_GET_HANDLE(pKernelChannel), NVA06F_CTRL_CMD_STOP_CHANNEL, &stopChannelParams, sizeof(stopChannelParams)) @ nv_gpu_ops.c:11190
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertOkFailedNoLog: Assertion failed: GPU lost from the bus [NV_ERR_GPU_IS_LOST] (0x0000000F) returned from pRmApi->Control(pRmApi, RES_GET_CLIENT_HANDLE(pKernelChannel), RES_GET_HANDLE(pKernelChannel), NVA06F_CTRL_CMD_STOP_CHANNEL, &stopChannelParams, sizeof(stopChannelParams)) @ nv_gpu_ops.c:11190
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertOkFailedNoLog: Assertion failed: GPU lost from the bus [NV_ERR_GPU_IS_LOST] (0x0000000F) returned from pRmApi->Control(pRmApi, RES_GET_CLIENT_HANDLE(pKernelChannel), RES_GET_HANDLE(pKernelChannel), NVA06F_CTRL_CMD_STOP_CHANNEL, &stopChannelParams, sizeof(stopChannelParams)) @ nv_gpu_ops.c:11190
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertOkFailedNoLog: Assertion failed: GPU lost from the bus [NV_ERR_GPU_IS_LOST] (0x0000000F) returned from pRmApi->Control(pRmApi, RES_GET_CLIENT_HANDLE(pKernelChannel), RES_GET_HANDLE(pKernelChannel), NVA06F_CTRL_CMD_STOP_CHANNEL, &stopChannelParams, sizeof(stopChannelParams)) @ nv_gpu_ops.c:11190
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertOkFailedNoLog: Assertion failed: GPU lost from the bus [NV_ERR_GPU_IS_LOST] (0x0000000F) returned from pRmApi->Control(pRmApi, RES_GET_CLIENT_HANDLE(pKernelChannel), RES_GET_HANDLE(pKernelChannel), NVA06F_CTRL_CMD_STOP_CHANNEL, &stopChannelParams, sizeof(stopChannelParams)) @ nv_gpu_ops.c:11190
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertOkFailedNoLog: Assertion failed: GPU lost from the bus [NV_ERR_GPU_IS_LOST] (0x0000000F) returned from pRmApi->Control(pRmApi, retainedChannel->session->handle, retainedChannel->rmSubDevice->subDeviceHandle, NV2080_CTRL_CMD_GPU_EVICT_CTX, &params, sizeof(params)) @ nv_gpu_ops.c:11210
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertOkFailedNoLog: Assertion failed: GPU lost from the bus [NV_ERR_GPU_IS_LOST] (0x0000000F) returned from pRmApi->Control(pRmApi, RES_GET_CLIENT_HANDLE(pKernelChannel), RES_GET_HANDLE(pKernelChannel), NVA06F_CTRL_CMD_STOP_CHANNEL, &stopChannelParams, sizeof(stopChannelParams)) @ nv_gpu_ops.c:11190
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertOkFailedNoLog: Assertion failed: GPU lost from the bus [NV_ERR_GPU_IS_LOST] (0x0000000F) returned from pRmApi->Control(pRmApi, retainedChannel->session->handle, retainedChannel->rmSubDevice->subDeviceHandle, NV2080_CTRL_CMD_GPU_EVICT_CTX, &params, sizeof(params)) @ nv_gpu_ops.c:11210
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertOkFailedNoLog: Assertion failed: GPU lost from the bus [NV_ERR_GPU_IS_LOST] (0x0000000F) returned from pRmApi->Control(pRmApi, RES_GET_CLIENT_HANDLE(pKernelChannel), RES_GET_HANDLE(pKernelChannel), NVA06F_CTRL_CMD_STOP_CHANNEL, &stopChannelParams, sizeof(stopChannelParams)) @ nv_gpu_ops.c:11190
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertOkFailedNoLog: Assertion failed: GPU lost from the bus [NV_ERR_GPU_IS_LOST] (0x0000000F) returned from pRmApi->Control(pRmApi, retainedChannel->session->handle, retainedChannel->rmSubDevice->subDeviceHandle, NV2080_CTRL_CMD_GPU_EVICT_CTX, &params, sizeof(params)) @ nv_gpu_ops.c:11210
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertOkFailedNoLog: Assertion failed: GPU lost from the bus [NV_ERR_GPU_IS_LOST] (0x0000000F) returned from pRmApi->Control(pRmApi, RES_GET_CLIENT_HANDLE(pKernelChannel), RES_GET_HANDLE(pKernelChannel), NVA06F_CTRL_CMD_STOP_CHANNEL, &stopChannelParams, sizeof(stopChannelParams)) @ nv_gpu_ops.c:11190
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertOkFailedNoLog: Assertion failed: GPU lost from the bus [NV_ERR_GPU_IS_LOST] (0x0000000F) returned from pRmApi->Control(pRmApi, retainedChannel->session->handle, retainedChannel->rmSubDevice->subDeviceHandle, NV2080_CTRL_CMD_GPU_EVICT_CTX, &params, sizeof(params)) @ nv_gpu_ops.c:11210
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertOkFailedNoLog: Assertion failed: GPU lost from the bus [NV_ERR_GPU_IS_LOST] (0x0000000F) returned from pRmApi->Control(pRmApi, RES_GET_CLIENT_HANDLE(pKernelChannel), RES_GET_HANDLE(pKernelChannel), NVA06F_CTRL_CMD_STOP_CHANNEL, &stopChannelParams, sizeof(stopChannelParams)) @ nv_gpu_ops.c:11190
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertOkFailedNoLog: Assertion failed: GPU lost from the bus [NV_ERR_GPU_IS_LOST] (0x0000000F) returned from pRmApi->Control(pRmApi, retainedChannel->session->handle, retainedChannel->rmSubDevice->subDeviceHandle, NV2080_CTRL_CMD_GPU_EVICT_CTX, &params, sizeof(params)) @ nv_gpu_ops.c:11210
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertOkFailedNoLog: Assertion failed: GPU lost from the bus [NV_ERR_GPU_IS_LOST] (0x0000000F) returned from pRmApi->Control(pRmApi, RES_GET_CLIENT_HANDLE(pKernelChannel), RES_GET_HANDLE(pKernelChannel), NVA06F_CTRL_CMD_STOP_CHANNEL, &stopChannelParams, sizeof(stopChannelParams)) @ nv_gpu_ops.c:11190
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertOkFailedNoLog: Assertion failed: GPU lost from the bus [NV_ERR_GPU_IS_LOST] (0x0000000F) returned from pRmApi->Control(pRmApi, retainedChannel->session->handle, retainedChannel->rmSubDevice->subDeviceHandle, NV2080_CTRL_CMD_GPU_EVICT_CTX, &params, sizeof(params)) @ nv_gpu_ops.c:11210
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertOkFailedNoLog: Assertion failed: GPU lost from the bus [NV_ERR_GPU_IS_LOST] (0x0000000F) returned from pRmApi->Control(pRmApi, RES_GET_CLIENT_HANDLE(pKernelChannel), RES_GET_HANDLE(pKernelChannel), NVA06F_CTRL_CMD_STOP_CHANNEL, &stopChannelParams, sizeof(stopChannelParams)) @ nv_gpu_ops.c:11190
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertOkFailedNoLog: Assertion failed: GPU lost from the bus [NV_ERR_GPU_IS_LOST] (0x0000000F) returned from pRmApi->Control(pRmApi, retainedChannel->session->handle, retainedChannel->rmSubDevice->subDeviceHandle, NV2080_CTRL_CMD_GPU_EVICT_CTX, &params, sizeof(params)) @ nv_gpu_ops.c:11210
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertOkFailedNoLog: Assertion failed: GPU lost from the bus [NV_ERR_GPU_IS_LOST] (0x0000000F) returned from pRmApi->Control(pRmApi, RES_GET_CLIENT_HANDLE(pKernelChannel), RES_GET_HANDLE(pKernelChannel), NVA06F_CTRL_CMD_STOP_CHANNEL, &stopChannelParams, sizeof(stopChannelParams)) @ nv_gpu_ops.c:11190
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertOkFailedNoLog: Assertion failed: GPU lost from the bus [NV_ERR_GPU_IS_LOST] (0x0000000F) returned from pRmApi->Control(pRmApi, retainedChannel->session->handle, retainedChannel->rmSubDevice->subDeviceHandle, NV2080_CTRL_CMD_GPU_EVICT_CTX, &params, sizeof(params)) @ nv_gpu_ops.c:11210
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvGpuOpsReportFatalError: uvm encountered global fatal error 0x60, requiring os reboot to recover.
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6699!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d00003; hObject=0xcaf00383; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ nv_gpu_ops.c:10561
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6700!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d00003; hObject=0xcaf0037f; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ nv_gpu_ops.c:10576
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ nv_gpu_ops.c:10582
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6701!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d00003; hObject=0xcaf0037e; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ nv_gpu_ops.c:10561
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6702!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d00003; hObject=0xcaf0037a; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ nv_gpu_ops.c:10576
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ nv_gpu_ops.c:10582
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6703!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d00003; hObject=0xcaf00379; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ nv_gpu_ops.c:10561
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6704!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d00003; hObject=0xcaf00375; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ nv_gpu_ops.c:10576
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ nv_gpu_ops.c:10582
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6705!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d00003; hObject=0xcaf00374; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ nv_gpu_ops.c:10561
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6706!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d00003; hObject=0xcaf00370; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ nv_gpu_ops.c:10576
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ nv_gpu_ops.c:10582
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6707!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d00003; hObject=0xcaf0036f; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ nv_gpu_ops.c:10561
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6708!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d00003; hObject=0xcaf0036b; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ nv_gpu_ops.c:10576
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ nv_gpu_ops.c:10582
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6709!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d00003; hObject=0xcaf0036a; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ nv_gpu_ops.c:10561
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6710!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d00003; hObject=0xcaf00366; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ nv_gpu_ops.c:10576
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ nv_gpu_ops.c:10582
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6711!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d00003; hObject=0xcaf00365; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ nv_gpu_ops.c:10561
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6712!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d00003; hObject=0xcaf00361; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ nv_gpu_ops.c:10576
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ nv_gpu_ops.c:10582
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6713!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d00003; hObject=0xcaf00360; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ nv_gpu_ops.c:10561
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6714!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d00003; hObject=0xcaf0035c; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ nv_gpu_ops.c:10576
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ nv_gpu_ops.c:10582
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6715!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d00003; hObject=0xcaf0035b; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ nv_gpu_ops.c:10561
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6716!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d00003; hObject=0xcaf0035a; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ nv_gpu_ops.c:10570
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6717!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d00003; hObject=0xcaf00358; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ nv_gpu_ops.c:10576
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ nv_gpu_ops.c:10582
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6718!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d00003; hObject=0xcaf00357; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ nv_gpu_ops.c:10561
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6719!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d00003; hObject=0xcaf00356; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ nv_gpu_ops.c:10570
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6720!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d00003; hObject=0xcaf00354; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ nv_gpu_ops.c:10576
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ nv_gpu_ops.c:10582
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6721!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d00003; hObject=0xcaf00353; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ nv_gpu_ops.c:10561
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6722!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d00003; hObject=0xcaf00352; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ nv_gpu_ops.c:10570
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6723!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d00003; hObject=0xcaf00350; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ nv_gpu_ops.c:10576
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ nv_gpu_ops.c:10582
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6724!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d00003; hObject=0xcaf0034f; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ nv_gpu_ops.c:10561
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6725!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d00003; hObject=0xcaf0034e; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ nv_gpu_ops.c:10570
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6726!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d00003; hObject=0xcaf0034c; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ nv_gpu_ops.c:10576
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ nv_gpu_ops.c:10582
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6727!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d00003; hObject=0xcaf0034b; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ nv_gpu_ops.c:10561
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6728!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d00003; hObject=0xcaf0034a; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ nv_gpu_ops.c:10570
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6729!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d00003; hObject=0xcaf00348; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ nv_gpu_ops.c:10576
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ nv_gpu_ops.c:10582
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6730!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d00003; hObject=0xcaf00347; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ nv_gpu_ops.c:10561
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6731!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d00003; hObject=0xcaf00346; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ nv_gpu_ops.c:10570
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6732!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d00003; hObject=0xcaf00344; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ nv_gpu_ops.c:10576
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ nv_gpu_ops.c:10582
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6733!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d00003; hObject=0xcaf00343; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ nv_gpu_ops.c:10561
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6734!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d00003; hObject=0xcaf00342; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ nv_gpu_ops.c:10570
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6735!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d00003; hObject=0xcaf00340; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ nv_gpu_ops.c:10576
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ nv_gpu_ops.c:10582
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6736!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d00003; hObject=0xcaf0033f; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ nv_gpu_ops.c:10561
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6737!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d00003; hObject=0xcaf0033e; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ nv_gpu_ops.c:10570
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6738!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d00003; hObject=0xcaf0033c; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ nv_gpu_ops.c:10576
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: status == NV_OK @ nv_gpu_ops.c:10582
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: kgmmuInvalidateTlb_GM107: TLB invalidation failed waiting for prior invalidate (status=0x0000000f), vaspaceFlags 0x4081081, scope 0x2, GFID 0
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6739!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d0026b; hObject=0x5c000036; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:1375
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6740!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d0026b; hObject=0x5c000035; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6741!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d0026b; hObject=0x5c000033; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:1375
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6742!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d0026b; hObject=0x5c000032; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:1375
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6743!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d0026b; hObject=0x5c000031; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6744!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d0026b; hObject=0x5c00002f; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:1375
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6745!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d0026b; hObject=0x5c00002e; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6746!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d0026b; hObject=0x5c00002c; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:1375
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6747!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d0026b; hObject=0x5c00002b; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:1375
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6748!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d0026b; hObject=0x5c00002a; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6749!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d0026b; hObject=0x5c000028; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:1375
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6750!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d0026b; hObject=0x5c000027; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6751!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d0026b; hObject=0x5c000025; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:1375
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6752!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d0026b; hObject=0x5c000024; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:1375
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6753!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d0026b; hObject=0x5c000023; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6754!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d0026b; hObject=0x5c000021; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:1375
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6755!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d0026b; hObject=0x5c000020; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6756!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d0026b; hObject=0x5c00001c; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:1375
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6757!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d0026b; hObject=0x5c00007d; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6758!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d0026b; hObject=0x5c00007c; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6759!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d0026b; hObject=0x5c00007b; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6760!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d0026b; hObject=0x5c00007a; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6761!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1e0026d; hObject=0xcaf00001; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6762!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1e0026d; hObject=0xcaf00000; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6763!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d0026b; hObject=0x5c00001b; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:1375
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6764!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d0026b; hObject=0x5c00001a; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6765!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d0026b; hObject=0x5c000014; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:1375
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6766!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d0026b; hObject=0x5c000013; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:1375
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6767!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d0026b; hObject=0x5c000044; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:1375
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6768!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d0026b; hObject=0x5c000043; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6769!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d0026b; hObject=0x5c000041; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:1375
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6770!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d0026b; hObject=0x5c000040; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6771!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d0026b; hObject=0x5c00003e; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:1375
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6772!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d0026b; hObject=0x5c00003d; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6773!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d0026b; hObject=0x5c00003b; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:1375
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6774!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d0026b; hObject=0x5c00003a; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6775!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d0026b; hObject=0x5c000038; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:1375
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6776!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d0026b; hObject=0x5c000052; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:1375
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6777!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d0026b; hObject=0x5c000051; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6778!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d0026b; hObject=0x5c00004f; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:1375
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6779!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d0026b; hObject=0x5c00004e; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6780!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d0026b; hObject=0x5c00004c; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:1375
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6781!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d0026b; hObject=0x5c00004b; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6782!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d0026b; hObject=0x5c000049; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:1375
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6783!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d0026b; hObject=0x5c000048; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6784!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d0026b; hObject=0x5c000046; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:1375
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 kgmmuInvalidateTlb_GM107: TLB invalidation failed waiting for prior invalidate (status=0x0000000f), vaspaceFlags 0x84004000, scope 0x2, GFID 0
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6785!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d0026b; hObject=0x5c000009; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ vaspace_api.c:573
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6786!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d0026b; hObject=0x5c000008; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ vaspace_api.c:573
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6787!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d0026b; hObject=0x5c000004; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:1375
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6788!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d0026b; hObject=0x5c000053; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6789!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d0026b; hObject=0x5c000045; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6790!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d0026b; hObject=0x5c000037; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6791!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d0026b; hObject=0x5c000003; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6792!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d0026b; hObject=0x5c000073; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_client.c:844
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:259
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ rs_server.c:1375
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 76 sequence 6793!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _deviceTeardown: Disable of Cuda limit activation failedNVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6794!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d0026b; hObject=0x5c000002; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvGpuOpsReportFatalError: uvm encountered global fatal error 0x60, requiring os reboot to recover.
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: nvGpuOpsReportFatalError: uvm encountered global fatal error 0x60, requiring os reboot to recover.
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 10 sequence 6795!
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 rpcRmApiFree_GSP: GspRmFree failed: hClient=0xc1d00003; hObject=0xcaf00334; paramsStatus=0x00000000; status=0x0000000f
+2026-08-12T07:05:56+02:00 gpubox kernel: NVRM: GPU0 nvAssertFailedNoLog: Assertion failed: (status == NV_OK) || (status == NV_ERR_GPU_IN_FULLCHIP_RESET) @ vaspace_api.c:573
+2026-08-12T07:05:56+02:00 gpubox kernel: r8169 0000:07:00.0: invalid VPD tag 0x00 (size 0) at offset 0; assume missing optional EEPROM
+2026-08-12T07:05:58+02:00 gpubox kernel: audit: type=1400 audit(1786511158.077:254): apparmor="DENIED" operation="open" class="file" profile="lsusb" name="/sys/devices/pci0000:00/0000:00:08.1/0000:75:00.3/uevent" pid=44201 comm="lsusb" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+2026-08-12T07:05:58+02:00 gpubox kernel: audit: type=1400 audit(1786511158.077:255): apparmor="DENIED" operation="open" class="file" profile="lsusb" name="/sys/devices/pci0000:00/0000:00:08.1/uevent" pid=44201 comm="lsusb" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+2026-08-12T07:05:58+02:00 gpubox kernel: audit: type=1400 audit(1786511158.077:256): apparmor="DENIED" operation="open" class="file" profile="lsusb" name="/sys/devices/pci0000:00/uevent" pid=44201 comm="lsusb" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+2026-08-12T07:05:58+02:00 gpubox kernel: audit: type=1400 audit(1786511158.077:257): apparmor="DENIED" operation="open" class="file" profile="lsusb" name="/sys/devices/pci0000:00/0000:00:08.3/0000:76:00.0/uevent" pid=44201 comm="lsusb" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+2026-08-12T07:05:58+02:00 gpubox kernel: audit: type=1400 audit(1786511158.077:258): apparmor="DENIED" operation="open" class="file" profile="lsusb" name="/sys/devices/pci0000:00/0000:00:08.3/uevent" pid=44201 comm="lsusb" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+2026-08-12T07:05:58+02:00 gpubox kernel: audit: type=1400 audit(1786511158.077:259): apparmor="DENIED" operation="open" class="file" profile="lsusb" name="/sys/devices/pci0000:00/uevent" pid=44201 comm="lsusb" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+2026-08-12T07:05:58+02:00 gpubox kernel: audit: type=1400 audit(1786511158.077:260): apparmor="DENIED" operation="open" class="file" profile="lsusb" name="/sys/devices/pci0000:00/0000:00:02.1/0000:03:00.0/0000:04:0c.0/0000:0f:00.0/uevent" pid=44201 comm="lsusb" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+2026-08-12T07:05:58+02:00 gpubox kernel: audit: type=1400 audit(1786511158.077:261): apparmor="DENIED" operation="open" class="file" profile="lsusb" name="/sys/devices/pci0000:00/0000:00:02.1/0000:03:00.0/0000:04:0c.0/uevent" pid=44201 comm="lsusb" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+2026-08-12T07:05:58+02:00 gpubox kernel: audit: type=1400 audit(1786511158.078:262): apparmor="DENIED" operation="open" class="file" profile="lsusb" name="/sys/devices/pci0000:00/0000:00:02.1/0000:03:00.0/uevent" pid=44201 comm="lsusb" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+2026-08-12T07:05:58+02:00 gpubox kernel: audit: type=1400 audit(1786511158.078:263): apparmor="DENIED" operation="open" class="file" profile="lsusb" name="/sys/devices/pci0000:00/0000:00:02.1/uevent" pid=44201 comm="lsusb" requested_mask="r" denied_mask="r" fsuid=0 ouid=0
+2026-08-12T07:06:07+02:00 gpubox kernel: snd_hda_codec_nvhdmi hdaudioC0D0: HDMI: invalid ELD buf size -1
+2026-08-12T07:06:07+02:00 gpubox kernel: snd_hda_codec_nvhdmi hdaudioC0D0: HDMI: invalid ELD buf size -1
+2026-08-12T07:06:07+02:00 gpubox kernel: snd_hda_codec_nvhdmi hdaudioC0D0: HDMI: invalid ELD buf size -1
+2026-08-12T07:06:07+02:00 gpubox kernel: snd_hda_codec_nvhdmi hdaudioC0D0: HDMI: invalid ELD buf size -1
+2026-08-12T07:06:07+02:00 gpubox kernel: snd_hda_codec_nvhdmi hdaudioC0D0: HDMI: invalid ELD buf size -1
+2026-08-12T07:06:07+02:00 gpubox kernel: snd_hda_codec_nvhdmi hdaudioC0D0: HDMI: invalid ELD buf size -1
+2026-08-12T07:06:07+02:00 gpubox kernel: snd_hda_codec_nvhdmi hdaudioC0D0: HDMI: invalid ELD buf size -1
+2026-08-12T07:06:07+02:00 gpubox kernel: snd_hda_codec_nvhdmi hdaudioC0D0: HDMI: invalid ELD buf size -1
+2026-08-12T07:06:07+02:00 gpubox kernel: snd_hda_codec_nvhdmi hdaudioC0D0: HDMI: invalid ELD buf size -1
+2026-08-12T07:06:07+02:00 gpubox kernel: snd_hda_codec_nvhdmi hdaudioC0D0: HDMI: invalid ELD buf size -1
+2026-08-12T07:06:07+02:00 gpubox kernel: snd_hda_codec_nvhdmi hdaudioC0D0: HDMI: invalid ELD buf size -1
+2026-08-12T07:06:07+02:00 gpubox kernel: snd_hda_codec_nvhdmi hdaudioC0D0: HDMI: invalid ELD buf size -1
+2026-08-12T07:06:07+02:00 gpubox kernel: snd_hda_codec_nvhdmi hdaudioC0D0: HDMI: invalid ELD buf size -1
+2026-08-12T07:06:07+02:00 gpubox kernel: snd_hda_codec_nvhdmi hdaudioC0D0: HDMI: invalid ELD buf size -1
+2026-08-12T07:06:07+02:00 gpubox kernel: snd_hda_codec_nvhdmi hdaudioC0D0: HDMI: invalid ELD buf size -1
+2026-08-12T07:06:07+02:00 gpubox kernel: snd_hda_codec_nvhdmi hdaudioC0D0: HDMI: invalid ELD buf size -1
+2026-08-12T07:06:07+02:00 gpubox kernel: NVRM: _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 78 sequence 6796!
+2026-08-12T07:06:07+02:00 gpubox kernel: NVRM: _issueRpcAndWait: rpcSendMessage failed with status 0x0000000f for fn 78 sequence 6797!

@@ -10,12 +10,14 @@ Published as supporting data for
 (the no-AER / firmware sub-case) and a corresponding NVIDIA developer forums
 report referencing internal bug **6426268**.
 
-The card has failed **29 times since 2026-07-30** across two complete platforms
+The card has failed **36 times since 2026-07-30** across two complete platforms
 (Z390/i9-9900K/DDR4/PCIe Gen3 and X870/Ryzen 9 9900X/DDR5/PCIe Gen5), four
 driver builds (Linux open kernel modules 580.173.02 / 595.84 / 610.43.02,
 Windows 610.88), and three OS installs (Ubuntu 26.04, Windows 11 twice — one
-completely fresh). These captures are from the Windows side of the same box,
-where a PSU-side logger could run independently of the GPU.
+completely fresh). The Windows captures carry independent 2-second PSU-rail
+telemetry; the Linux captures (`2026-08-11-fault30`, `2026-08-12-fault34`) are
+live `lspci`/sysfs reads taken while the GPU was off the bus but the host still
+ran — the same failure from the other OS.
 
 ## Captures
 
@@ -25,6 +27,8 @@ where a PSU-side logger could run independently of the GPU.
 | `2026-08-09-overlay-disabled/` | failure with the NVIDIA container/overlay stack fully stopped — eliminates the overlay as a factor |
 | `2026-08-10-fresh-install/` | failure 71 minutes after first boot of a **brand-new Windows install** — eliminates OS/driver-install state |
 | `2026-08-10-fault29-no-bugcheck/` | **the key capture**: GPU fell off the bus and the host survived — telemetry runs *through and past* the death-second. Includes symbolized `!analyze -v` outputs in `debugger/` |
+| `2026-08-11-fault30/` | **first Linux capture** — PCIe link still trained at Gen5 x16 with the GPU dead, zero AER; the observation the hardware case rests on |
+| `2026-08-12-fault34/` | Linux capture taken 49 s after the Xid, showing **all-ones config space** (`Unknown header type 7f`) — read its README: most likely an early transient, not a worse failure mode |
 
 Each directory has its own `README.md` with the timeline, the samples straddling
 the fault, and per-capture caveats (including clock-reference notes — the box

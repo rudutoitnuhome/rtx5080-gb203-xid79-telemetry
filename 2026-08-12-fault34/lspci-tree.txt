@@ -1,0 +1,43 @@
+-[0000:00]-+-00.0  Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Root Complex
+           +-00.2  Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge IOMMU
+           +-01.0  Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Dummy Host Bridge
+           +-01.1-[01]--+-00.0  NVIDIA Corporation GB203 [GeForce RTX 5080]
+           |            \-00.1  NVIDIA Corporation GB203 High Definition Audio Controller
+           +-01.2-[02]----00.0  KIOXIA Corporation Device 0040
+           +-02.0  Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Dummy Host Bridge
+           +-02.1-[03-10]----00.0-[04-10]--+-00.0-[05]--
+           |                               +-01.0-[06]--
+           |                               +-02.0-[07]----00.0  Realtek Semiconductor Co., Ltd. RTL8125 2.5GbE Controller
+           |                               +-03.0-[08]----00.0  Realtek Semiconductor Co., Ltd. RTL8922AE 802.11be PCIe Wireless Network Adapter
+           |                               +-04.0-[09]--
+           |                               +-05.0-[0a]--
+           |                               +-06.0-[0b]--
+           |                               +-07.0-[0c]--
+           |                               +-08.0-[0d]----00.0  Micron/Crucial Technology P2 [Nick P2] / P3 / P3 Plus NVMe PCIe SSD (DRAM-less)
+           |                               +-0a.0-[0e]----00.0  Samsung Electronics Co Ltd NVMe SSD Controller SM961/PM961/SM963
+           |                               +-0c.0-[0f]----00.0  Advanced Micro Devices, Inc. [AMD] 800 Series Chipset USB 3.x XHCI Controller
+           |                               \-0d.0-[10]----00.0  Advanced Micro Devices, Inc. [AMD] 600 Series Chipset SATA Controller
+           +-02.2-[11-74]----00.0-[12-74]--+-00.0-[13-42]--
+           |                               +-01.0-[43-72]--
+           |                               +-02.0-[73]----00.0  ASMedia Technology Inc. ASM4242 USB 3.2 xHCI Controller
+           |                               \-03.0-[74]----00.0  ASMedia Technology Inc. ASM4242 USB 4 / Thunderbolt 3 Host Router
+           +-03.0  Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Dummy Host Bridge
+           +-04.0  Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Dummy Host Bridge
+           +-08.0  Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Dummy Host Bridge
+           +-08.1-[75]--+-00.0  Advanced Micro Devices, Inc. [AMD/ATI] Granite Ridge [Radeon Graphics]
+           |            +-00.1  Advanced Micro Devices, Inc. [AMD/ATI] Radeon High Definition Audio Controller
+           |            +-00.2  Advanced Micro Devices, Inc. [AMD] Family 19h PSP/CCP
+           |            +-00.3  Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge USB 3.1 xHCI
+           |            +-00.4  Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge USB 3.1 xHCI
+           |            \-00.6  Advanced Micro Devices, Inc. [AMD] Ryzen HD Audio Controller
+           +-08.3-[76]----00.0  Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge USB 2.0 xHCI
+           +-14.0  Advanced Micro Devices, Inc. [AMD] FCH SMBus Controller
+           +-14.3  Advanced Micro Devices, Inc. [AMD] FCH LPC Bridge
+           +-18.0  Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Data Fabric; Function 0
+           +-18.1  Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Data Fabric; Function 1
+           +-18.2  Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Data Fabric; Function 2
+           +-18.3  Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Data Fabric; Function 3
+           +-18.4  Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Data Fabric; Function 4
+           +-18.5  Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Data Fabric; Function 5
+           +-18.6  Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Data Fabric; Function 6
+           \-18.7  Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Data Fabric; Function 7

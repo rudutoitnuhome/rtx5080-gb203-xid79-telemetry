@@ -1,0 +1,13 @@
+01:00.0 VGA compatible controller: NVIDIA Corporation GB203 [GeForce RTX 5080] (rev a1) (prog-if 00 [VGA controller])
+	Subsystem: PNY Device 1432
+	!!! Unknown header type 7f
+	Interrupt: pin ? routed to IRQ 157
+	IOMMU group: 13
+	Region 0: Memory at d8000000 (32-bit, non-prefetchable) [size=64M]
+	Region 1: Memory at 1000000000 (64-bit, prefetchable) [size=16G]
+	Region 3: Memory at 1410000000 (64-bit, prefetchable) [size=32M]
+	Region 5: I/O ports at f000 [size=128]
+	Expansion ROM at dc000000 [disabled] [size=512K]
+	Kernel driver in use: nvidia
+	Kernel modules: nvidiafb, nouveau, nvidia_drm, nvidia
+

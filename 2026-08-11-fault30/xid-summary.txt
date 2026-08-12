@@ -1,0 +1,2 @@
+2026-08-11T15:06:57+02:00 gpubox kernel: NVRM: Xid (PCI:0000:01:00): 79, GPU has fallen off the bus.
+2026-08-11T15:06:57+02:00 gpubox kernel: NVRM: Xid (PCI:0000:01:00): 154, GPU recovery action changed from 0x0 (None) to 0x2 (OS Reboot)
